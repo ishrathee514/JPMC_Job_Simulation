@@ -1,4 +1,4 @@
-J.P. Morgan – Financial Risk & Quantitative Analysis
+# J.P. Morgan – Financial Risk & Quantitative Analysis
 Overview
 
 This project simulates the work of analysts in J.P. Morgan’s Quantitative Research and Risk teams.
